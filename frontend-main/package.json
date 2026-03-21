@@ -16,11 +16,11 @@
     "@primer/react": "^36.27.0",
     "@testing-library/jest-dom": "^6.4.8",
     "@uiw/react-heat-map": "^2.2.2",
-    "axios": "^1.7.3",
+    "axios": "^1.13.6",
     "jsdom": "^24.1.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.25.1",
+    "react-router-dom": "^6.30.3",
     "text-encoding": "^0.7.0"
   },
   "devDependencies": {
